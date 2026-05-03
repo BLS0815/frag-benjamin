@@ -170,6 +170,12 @@ section.site-footer { padding-block: 0; }
   content: ""; display: block; height: 2px; background: var(--gold-500);
   margin-top: 6px; border-radius: 1px;
 }
+/* Highlight: Hauptelement im Menue (z. B. "Frag Benjamin") */
+.site-nav a.is-highlight,
+.site-nav__mobile a.is-highlight {
+  color: var(--gold-700);
+  font-weight: 600;
+}
 /* -------- DISCLAIMER NOTE -------- */
 /* Used near CTAs that lead to external content (e.g. "Zur App →") */
 .disclaimer-note {
@@ -240,8 +246,16 @@ section.site-footer { padding-block: 0; }
   line-height: 1.45;
   font-weight: 300;
   color: rgba(245,240,232,.88);
+  margin: 0 0 var(--s-5);
+  max-width: 38ch;
+}
+.hero__quote {
+  font-size: clamp(0.95rem, 1.3vw, 1.0625rem);
+  line-height: 1.5;
+  font-style: italic;
+  color: rgba(245,240,232,.55);
   margin: 0 0 var(--s-7);
-  max-width: 34ch;
+  max-width: 38ch;
 }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: var(--s-6); }
 .hero__note {
@@ -510,4 +524,25 @@ section.site-footer { padding-block: 0; }
 }
 @media (max-width: 520px) {
   .site-footer__grid { grid-template-columns: 1fr; }
+}
+
+/* -------- HERO-CRISIS-BAR (Sofortzugang direkt unter Hero) -------- */
+.hero-crisis-bar {
+  background: var(--marine-700);
+  border-top: 1px solid rgba(201,168,76,.18);
+  padding: var(--s-5) 0 var(--s-6);
+  text-align: center;
+}
+.hero-crisis-bar__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-3);
+}
+.hero-crisis-bar__lead {
+  font-size: 14.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,.55);
+  margin: 0;
 }
